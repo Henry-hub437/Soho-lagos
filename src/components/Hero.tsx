@@ -1,17 +1,19 @@
 import { motion } from 'motion/react';
 import heroImage from '../assets/images/hero_restaurant_1779985275344.png';
+import { AuroraBackground } from './AuroraBackground';
 
 export default function Hero() {
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: `url(${heroImage})`,
-        }}
-      >
-        <div className="absolute inset-0 bg-gradient-to-b from-brand-black/70 via-brand-black/40 to-brand-black/90" />
-      </div>
+      <AuroraBackground className="absolute inset-0 w-full h-full z-0" showRadialGradient={false}>
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-30 mix-blend-overlay"
+          style={{
+            backgroundImage: `url(${heroImage})`,
+          }}
+        ></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-brand-black/95 via-brand-black/80 to-brand-black/95" />
+      </AuroraBackground>
 
       <div className="relative z-10 text-center px-4 max-w-5xl mx-auto mt-20">
         <motion.div
