@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import heroImage from '../assets/images/hero_restaurant_1779985275344.png';
 
 export default function Hero() {
   return (
@@ -6,7 +7,7 @@ export default function Hero() {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: 'url(/src/assets/images/hero_restaurant_1779985275344.png)',
+          backgroundImage: `url(${heroImage})`,
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-brand-black/70 via-brand-black/40 to-brand-black/90" />

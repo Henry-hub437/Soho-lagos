@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import galleryInterior from '../assets/images/gallery_interior_1779985331834.png';
 
 export default function About() {
   return (
@@ -14,13 +15,9 @@ export default function About() {
           >
             <div className="relative h-[600px] w-full">
               <img 
-                src="/src/assets/images/gallery_lounge_1779986500000.png" 
+                src={galleryInterior} 
                 alt="SOHO Interior" 
                 referrerPolicy="no-referrer"
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.src = '/src/assets/images/gallery_interior_1779985331834.png';
-                }}
                 className="absolute inset-0 w-full h-full object-cover rounded-sm"
               />
               <div className="absolute -bottom-8 -right-8 w-64 h-64 border-2 border-brand-gold hidden md:block -z-10"></div>

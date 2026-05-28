@@ -1,5 +1,7 @@
 import { motion } from 'motion/react';
 import { MenuItem } from '../types';
+import dishPremium from '../assets/images/dish_premium_1779985315273.png';
+import cocktailSignature from '../assets/images/cocktail_signature_1779985292996.png';
 
 const menuItems: MenuItem[] = [
   {
@@ -7,7 +9,7 @@ const menuItems: MenuItem[] = [
     name: 'SOHO Signature Tomahawk',
     description: 'Dry-aged premium cut, truffle butter, roasted root vegetables.',
     price: '₦45,000',
-    image: '/src/assets/images/dish_premium_1779985315273.png',
+    image: dishPremium,
     category: 'Mains'
   },
   {
@@ -15,7 +17,7 @@ const menuItems: MenuItem[] = [
     name: 'Lekki Seafood Platter',
     description: 'Grilled lobster, jumbo prawns, calamari, spicy lemon garlic butter.',
     price: '₦40,000',
-    image: '/src/assets/images/dish_premium_1779985315273.png',
+    image: dishPremium,
     category: 'Mains'
   },
   {
@@ -23,7 +25,7 @@ const menuItems: MenuItem[] = [
     name: 'Golden Margarita',
     description: 'Premium tequila, fresh lime, agave, 24k gold flakes.',
     price: '₦12,000',
-    image: '/src/assets/images/cocktail_signature_1779985292996.png',
+    image: cocktailSignature,
     category: 'Drinks'
   },
   {
@@ -31,7 +33,7 @@ const menuItems: MenuItem[] = [
     name: 'Smoked Old Fashioned',
     description: 'Aged bourbon, bitters, orange zest, cherry wood smoke.',
     price: '₦15,000',
-    image: '/src/assets/images/cocktail_signature_1779985292996.png',
+    image: cocktailSignature,
     category: 'Drinks'
   }
 ];

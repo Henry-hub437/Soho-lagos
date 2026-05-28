@@ -1,12 +1,13 @@
 import { motion } from 'motion/react';
 import { MessageCircle, Phone } from 'lucide-react';
+import heroImage from '../assets/images/hero_restaurant_1779985275344.png';
 
 export default function Reservation() {
   return (
     <section id="reservations" className="py-24 bg-brand-cream border-t border-black/5 relative">
       <div className="absolute inset-0 z-0">
         <img 
-          src="/src/assets/images/hero_restaurant_1779985275344.png" 
+          src={heroImage} 
           alt="Background" 
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover opacity-10"

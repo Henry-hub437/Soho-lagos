@@ -1,10 +1,14 @@
 import { motion } from 'motion/react';
+import interiorImg from '../assets/images/gallery_interior_1779985331834.png';
+import seafoodImg from '../assets/images/dish_seafood_1779985359799.png';
+import premiumImg from '../assets/images/dish_premium_1779985315273.png';
+import cocktailImg from '../assets/images/cocktail_signature_1779985292996.png';
 
 const images = [
-  { url: '/src/assets/images/gallery_interior_1779985331834.png', span: 'col-span-2 row-span-2' },
-  { url: '/src/assets/images/dish_seafood_1779985359799.png', span: 'col-span-1 row-span-1' },
-  { url: '/src/assets/images/dish_premium_1779985315273.png', span: 'col-span-1 row-span-1' },
-  { url: '/src/assets/images/cocktail_signature_1779985292996.png', span: 'col-span-2 row-span-1' },
+  { url: interiorImg, span: 'col-span-2 row-span-2' },
+  { url: seafoodImg, span: 'col-span-1 row-span-1' },
+  { url: premiumImg, span: 'col-span-1 row-span-1' },
+  { url: cocktailImg, span: 'col-span-2 row-span-1' },
 ];
 
 export default function Gallery() {
