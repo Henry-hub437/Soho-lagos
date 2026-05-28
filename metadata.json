@@ -1,0 +1,6 @@
+{
+  "name": "SOHO LAGOS LEKKI",
+  "description": "A modern, premium, mobile-responsive website for a high-end restaurant in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
