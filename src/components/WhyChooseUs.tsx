@@ -46,7 +46,7 @@ export default function WhyChooseUs() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, duration: 0.6 }}
-              className="flex flex-col text-left group border border-black/5 p-8 bg-[#FDFBF7]"
+              className="flex flex-col text-left group border border-black/5 p-8 bg-[#FDFBF7] transition-all duration-300 hover:scale-[1.03] hover:shadow-xl hover:shadow-black/5 hover:border-brand-gold/30"
             >
               <div className="text-brand-gold mb-6">
                 {feature.icon}
